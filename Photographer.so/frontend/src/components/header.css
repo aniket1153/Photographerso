@@ -1,0 +1,84 @@
+/* Global styles for the Header */
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 1.5rem; /* Tailwind's px-6 */
+    padding-right: 1.5rem; /* Tailwind's px-6 */
+    border-radius: 0.5rem; /* Tailwind's rounded-lg */
+  }
+  
+  @media (min-width: 768px) {
+    .header {
+      flex-direction: row; /* Tailwind's md:flex-row */
+      padding-left: 2.5rem; /* Tailwind's md:px-10 */
+      padding-right: 2.5rem; /* Tailwind's md:px-10 */
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .header {
+      padding-left: 5rem; /* Tailwind's lg:px-20 */
+      padding-right: 5rem; /* Tailwind's lg:px-20 */
+    }
+  }
+  
+  /* Header Left section */
+  .header-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem; /* Tailwind's gap-4 */
+    text-align: center;
+  }
+  
+  /* Header Title (Main Heading) */
+  .header-title {
+    font-size: 1.875rem; /* Tailwind's text-3xl */
+    color: #000; /* Tailwind's text-primary */
+    font-weight: 600; /* Tailwind's font-semibold */
+    line-height: 1.25; /* Tailwind's leading-tight */
+  }
+  
+  @media (min-width: 768px) {
+    .header-title {
+      font-size: 2.25rem; /* Tailwind's md:text-4xl */
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .header-title {
+      font-size: 3rem; /* Tailwind's lg:text-5xl */
+    }
+  }
+  
+  /* Header Subtitle (Description) */
+  .header-description {
+    margin-top: 1rem;
+    font-size: 1rem; /* Tailwind's text-base */
+    color: #4b5563; /* Tailwind's text-gray-600 */
+  }
+  
+  /* Explore Button */
+  .explore-btn {
+    background-color: #000; /* Tailwind's bg-primary */
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.50rem 1.25rem; /* Tailwind's px-6 py-3 */
+    border-radius: 9999px; /* Tailwind's rounded-full */
+    text-decoration: none;
+    font-weight: 500; /* Tailwind's font-medium */
+  }
+  
+  .explore-btn img {
+    width: 0.75rem; /* Tailwind's w-3 */
+    margin-left: 0.5rem; /* Space between text and icon */
+  }
+  
+  /* Header Image */
+  .header-img {
+    width: 100%; /* Tailwind's w-full */
+    border-radius: 0.5rem; /* Optional: add rounded corners to the image */
+  }
+  

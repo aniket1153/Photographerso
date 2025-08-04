@@ -1,0 +1,78 @@
+/* Footer container */
+footer {
+  padding-top: 2.5rem; /* pt-10 */
+  padding-bottom: 4rem; /* pb-16 */
+}
+
+.container {
+  /* border: 1px solid red; */
+  width: 100%;
+  margin: 0 auto;
+  padding: 0.8rem;
+
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(217, 217, 217, 0.37);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Flex layout for footer */
+footer .footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* gap-[30px] */
+}
+
+@media (min-width: 768px) {
+  footer .footer-content {
+    flex-direction: row; /* flex-row on medium and larger screens */
+  }
+}
+
+/* Footer column content */
+footer .footer-column {
+  flex: 1;
+}
+
+footer .footer-column img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Social links styling */
+footer .social-links {
+  display: flex;
+  gap: 12px; /* gap-3 */
+  margin-top: 1rem;
+}
+
+footer .social-links a:hover {
+  scale: 1.1;
+  transition: all 0.4s ease;
+}
+
+/* Heading and link text styles */
+footer h2 {
+  font-size: 20px; /* text-[20px] */
+  font-weight: 700; /* font-[700] */
+  line-height: 30px; /* leading-[30px] */
+  color: #333; /* text-headingColor */
+  margin-bottom: 1.5rem; /* mb-6 */
+}
+
+footer .footer-column a {
+  font-size: 16px; /* text-[16px] */
+  line-height: 1.75rem; /* leading-7 */
+  font-weight: 400; /* font-[400] */
+  color: #555; /* text-textColor */
+  text-decoration: none;
+  display: block;
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+footer .footer-column a:hover {
+  color: #000;
+  text-decoration: underline;
+}

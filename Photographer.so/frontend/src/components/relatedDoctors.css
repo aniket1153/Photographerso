@@ -1,0 +1,89 @@
+/* Global styles for the RelatedDoctors component */
+.related-doctors {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem; /* Tailwind's gap-4 */
+    margin-top: 4rem; /* Tailwind's my-16 */
+    margin-bottom: 4rem; /* Tailwind's my-16 */
+    color: #262626; /* Tailwind's text-[#262626] */
+  }
+  
+  .related-doctors h1 {
+    font-size: 1.875rem; /* Tailwind's text-3xl */
+    font-weight: 500; /* Tailwind's font-medium */
+  }
+  
+  .related-doctors p {
+    font-size: 0.875rem; /* Tailwind's text-sm */
+    text-align: center; /* Tailwind's text-center */
+  }
+  
+  .related-doctors .description {
+    width: 33.33%; /* Tailwind's sm:w-1/3 */
+  }
+  
+  .related-doctors .doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Tailwind's grid grid-cols-auto */
+    gap: 1rem; /* Tailwind's gap-4 */
+    padding-top: 1.25rem; /* Tailwind's pt-5 */
+    gap: 1.5rem; /* Tailwind's gap-y-6 */
+    padding-left: 0.75rem; /* Tailwind's px-3 */
+    padding-right: 0.75rem; /* Tailwind's px-3 */
+  }
+  
+  .related-doctors .doctor-item {
+    border: 1px solid whitesmoke; /* Tailwind's border-[#C9D8FF] */
+    border-radius: 1rem; /* Tailwind's rounded-xl */
+    overflow: hidden;
+    cursor: pointer; /* Tailwind's cursor-pointer */
+    transition: all 0.5s ease; /* Tailwind's transition-all duration-500 */
+  }
+  
+  .related-doctors .doctor-item:hover {
+    transform: translateY(-10px); /* Tailwind's hover:translate-y-[-10px] */
+  }
+  
+  .related-doctors .doctor-item img {
+    background-color: #EAEFFF; /* Tailwind's bg-[#EAEFFF] */
+    width: 100%; /* Set the image to be responsive */
+  }
+  
+  .related-doctors .doctor-details {
+    padding: 1rem; /* Tailwind's p-4 */
+  }
+  
+  .related-doctors .availability {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; /* Tailwind's gap-2 */
+    font-size: 0.875rem; /* Tailwind's text-sm */
+    text-align: center; /* Tailwind's text-center */
+  }
+  
+  .related-doctors .availability .status-indicator {
+    width: 0.5rem; /* Tailwind's w-2 */
+    height: 0.5rem; /* Tailwind's h-2 */
+    border-radius: 9999px;
+  }
+  
+  .related-doctors .availability .available {
+    color: #38A169; /* Tailwind's text-green-500 */
+  }
+  
+  .related-doctors .availability .not-available {
+    color: #6B7280; /* Tailwind's text-gray-500 */
+  }
+  
+  .related-doctors .doctor-name {
+    color: #262626; /* Tailwind's text-[#262626] */
+    font-size: 1.125rem; /* Tailwind's text-lg */
+    font-weight: 500; /* Tailwind's font-medium */
+  }
+  
+  .related-doctors .doctor-specialty {
+    color: #5C5C5C; /* Tailwind's text-[#5C5C5C] */
+    font-size: 0.875rem; /* Tailwind's text-sm */
+  }
+  
